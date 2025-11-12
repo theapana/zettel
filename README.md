@@ -7,6 +7,7 @@ A digital slip-box of notes on research papers.
 - index.db generate from .bib files;
 - fields mostly map 1-1
 - or systematically,
+
     `in` : {inbook => booktitle; article => journal; book => n/a}
            {conference talk, poster => conference title}
            {seminar, colloquium => __}
@@ -35,15 +36,15 @@ Database schema
 
 `entries`
 
-| id | title | year | author |
-+----+-------+------+--------+
-| .. |  ...  |  ..  |   ...  |
+    | id | title | year | author |
+    +----+-------+------+--------+
+    | .. |  ...  |  ..  |   ...  |
 
 `links`
 
-| src | dst |
-+-----+-----+
-|  .. |  .. |
+    | src | dst |
+    +-----+-----+
+    |  .. |  .. |
 
 - src -> dst always chron. src preceeds dst; i.e. a fwdlink
 - backlinks computed by reversing fwdlinks
