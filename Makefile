@@ -20,7 +20,7 @@ main: $(OBJS)
 	pdftk pdf/*.pdf cat output $(TARGET)
 
 set_id/%:
-	$(eval ID=$(shell grep "$(notdir $@)" index/index.csv | cut -d, -f1))
+	$(eval ID=$(shell sqlite3 index/index.db "SELECT id FROM entries WHERE handle = '$(notdir $(basename $@))'"))
 
 $(OBJDIR)/%.pdf: src/%.md src/%.tex bib/%.bib set_id/%
 	pandoc -o "$@" --bibliography "$(word 3, $^)" $(ARGS) -H "$(word 2, $^)" -V classoption:id=$(ID) "$<"
