@@ -2,7 +2,7 @@
 
 A digital slip-box of notes on research papers.
 
-## Index
+## todo: Index
 
 - index.db generate from .bib files;
 - fields mostly map 1-1
