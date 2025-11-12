@@ -34,3 +34,4 @@ $a \oplus b$ individual sum, or \textit{plural object} \{$a$, $b$\}
 See Bylinina \& Nouwen (2018).}
 
 \vfill
+\scriptsize
